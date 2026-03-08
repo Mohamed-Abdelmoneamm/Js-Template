@@ -1,0 +1,5 @@
+// ترجع المسافة بين أعلى العنصر وأعلى الصفحة بالكامل offsetTop 
+//ترجع ارتفاع العنصر بوحدة البكسل. offsetHeight
+//كم بكسل نزل المستخدم لتحت في الصفحة. pageYOffset
+//scrollIntoView || Web Api To Scroll 
+
