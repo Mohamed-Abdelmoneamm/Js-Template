@@ -1,6 +1,11 @@
 # Special Design
 
-A single-page agency template built with vanilla JavaScript, HTML and CSS.
+![JavaScript](https://img.shields.io/badge/JavaScript-263447?style=flat&logo=javascript&logoColor=F7DF1E)
+![HTML](https://img.shields.io/badge/HTML-263447?style=flat&logo=html5&logoColor=FF8666)
+![CSS](https://img.shields.io/badge/CSS-263447?style=flat&logo=css&logoColor=BD9FFF)
+![Local storage](https://img.shields.io/badge/Local_storage-315064?style=flat)
+
+Open the site in two tabs and change the accent color in one. The other tab follows along. This was my way of exploring how much a page can do with browser APIs and a few JavaScript modules.
 
 [View the demo](https://js-single-page.netlify.app/)
 
